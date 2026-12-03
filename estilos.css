@@ -455,6 +455,9 @@ section { position: relative; }
 .pie { padding: 64px var(--lado) max(110px, calc(env(safe-area-inset-bottom) + 96px)); max-width: 1180px; margin: 0 auto; color: var(--t60); font-size: 15px; display: grid; gap: 10px; }
 .pie__marca { display: flex; align-items: center; gap: 10px; color: var(--tinta); font: 600 22px/1 var(--sans); letter-spacing: -.02em; }
 .pie__legal { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--linea); font-size: 13px; color: var(--t40); max-width: 70ch; }
+.pie__enlaces { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; }
+.pie__enlaces a { color: var(--t60); text-decoration: none; }
+.pie__enlaces a:hover { color: var(--tinta); }
 
 /* ───────────── Bix ───────────── */
 .lanzador {

@@ -5,7 +5,7 @@
   // Rellena esto si quieres que Botix enlace al alta o dé un contacto real.
   const CONFIG = {
     alta: 'https://app.botix.software/crear.html',
-    contacto: '',  // p. ej. 'hola@tudominio.com'
+    contacto: 'soporte@botix.software',
   };
 
   // ─────────────────────────────── utilidades de texto
