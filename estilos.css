@@ -384,6 +384,15 @@ section { position: relative; }
 .plan .btn { align-self: flex-start; }
 .precios__nota { margin: 30px auto 0; max-width: 46rem; text-align: center; color: var(--t40); font-size: 14px; }
 .plan__aclaracion { margin-top: 14px; font-size: 13px; color: var(--t60); }
+.medida { margin: clamp(56px, 7vw, 90px) auto 0; max-width: 1180px; display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: 20px; align-items: stretch; scroll-margin-top: 100px; }
+.medida__intro { padding: 8px 6px; align-self: center; }
+.medida__intro h3 { margin: 16px 0 14px; font: 500 clamp(24px, 2.4vw, 32px)/1.15 var(--sans); letter-spacing: -.03em; }
+.medida__intro h3 em { font-family: var(--serif); color: var(--acento); }
+.medida__intro p:last-child { color: var(--t60); font-size: 15px; }
+.medida__opcion { display: flex; flex-direction: column; gap: 14px; padding: 30px 28px; border-radius: 26px; background: var(--fondo-2); border: 1px solid var(--linea); }
+.medida__opcion h4 { font: 500 22px/1.2 var(--sans); letter-spacing: -.02em; }
+.medida__opcion p:not(.plan__eti) { flex: 1; color: var(--t80); font-size: 15px; }
+.medida__opcion .btn { align-self: flex-start; }
 .compra { padding: 0 var(--lado) clamp(80px, 10vw, 140px); scroll-margin-top: 100px; }
 .compra__tarjeta { max-width: 1180px; margin: auto; padding: clamp(24px, 5vw, 60px); border: 1px solid rgb(154 141 255 / .4); border-radius: 32px; background: radial-gradient(ellipse at top left, rgb(154 141 255 / .17), transparent 65%), var(--fondo-2); display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(28px, 5vw, 64px); }
 .compra h2 { margin: 18px 0; font: 500 clamp(32px, 4vw, 52px)/1.08 var(--sans); letter-spacing: -.035em; }
@@ -748,7 +757,7 @@ section[id] { scroll-margin-top: 96px; }
   .tarjeta { grid-template-columns: 1fr; }
   .pila__hueco { position: relative; height: auto; min-height: 0; padding-top: 0; margin-bottom: 20px; }
   .tarjeta { top: 0; }
-  .planes { grid-template-columns: 1fr; max-width: 560px; }
+  .planes, .medida { grid-template-columns: 1fr; max-width: 560px; }
   .pasos { grid-template-columns: 1fr; max-width: 560px; }
 }
 @media (max-width: 760px) {

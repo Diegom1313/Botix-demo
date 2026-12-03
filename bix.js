@@ -43,7 +43,7 @@
     web: 'La **web profesional** cuesta **99 €** de diseño y puesta en marcha, una vez, y **15 €/mes** de alojamiento y mantenimiento.\n\nSolo pagas los extras que uses:\n• Dominio propio: **19 €** una vez\n• Traslado desde tu web anterior, sin perder lo que Google ya conoce: **29 €** una vez\n• Página propia para cada servicio: **9 €** cada una\n\nSin IVA y sin permanencia. Lo que ya has pagado no se vuelve a cobrar aunque lo quites y lo vuelvas a poner.',
     auditoria: 'La **auditoría SEO y SEM** es **gratis**. Dejas tu web y tu correo y te llega el informe en PDF en un minuto, sin compromiso.',
     cobros: 'Cobrar señales o el precio de la cita va **incluido** en el asistente. El dinero entra en **tu propia cuenta de Stripe**, y Stripe cobra su comisión por cada pago, como con cualquier tienda online.',
-    todo: 'Esto es lo que vendemos, sin IVA y sin permanencia:\n\n• **Asistente de citas**: 299 € de alta + **29 €/mes**\n• **Web profesional**: 99 € + **15 €/mes** (extras: dominio 19 €, traslado 29 €, 9 € por página de servicio)\n• **Auditoría SEO y SEM**: **gratis**\n• **Cobro de citas** con tu Stripe: incluido en el asistente',
+    todo: 'Esto es lo que vendemos, sin IVA y sin permanencia:\n\n• **Asistente de citas**: 299 € de alta + **29 €/mes**\n• **Web profesional**: 99 € + **15 €/mes** (extras: dominio 19 €, traslado 29 €, 9 € por página de servicio)\n• **Auditoría SEO y SEM**: **gratis**\n• **Cobro de citas** con tu Stripe: incluido en el asistente\n• **Ayuda personalizada**: precio a medida, si quieres que te lo dejemos todo conectado',
   };
 
   const TEMAS = {
@@ -149,6 +149,9 @@
     { id: 'soporte', claves: ['soporte', 'ayuda', 'problema', 'falla', 'se cae', 'averia', 'atencion al cliente'],
       r: 'Si algo falla, te atiende **una persona por correo**, no un robot. El mantenimiento incluye actualizaciones, mejoras y parches de seguridad, y que tu asistente siga funcionando cuando WhatsApp o Instagram cambian algo.',
       op: ['¿Qué incluye la cuota?'] },
+    { id: 'medida', claves: ['ayuda personalizada', 'a medida', 'precio personalizado', 'presupuesto personalizado', 'personalizada', 'personalizado', 'instalacion', 'instalarlo', 'me lo instalais', 'me lo montais', 'me lo configurais', 'conectarlo', 'conectar', 'configurar', 'pedir auditoria', 'solicitar auditoria', 'auditoria para', 'consulta', 'consultoria', 'asesoramiento'],
+      r: () => `Botix **no necesita a nadie** para ponerse en marcha: WhatsApp, Instagram, Telegram, tu web y los cobros se conectan desde tu panel, paso a paso.\n\nAun así tienes dos opciones:\n• **Auditoría a petición**: pídela para **cualquier consulta** y revisamos tu caso, sin compromiso.\n• **Ayuda personalizada**: si quieres que te lo dejemos todo conectado o necesitas algo concreto, te hacemos un **presupuesto a medida**.\n\nEscríbenos a **${CONFIG.contacto}**.`,
+      op: ['¿Cuánto cuesta?', 'Quiero el mío'] },
     { id: 'merece', claves: ['merece la pena', 'vale la pena', 'compensa', 'rentable', 'mas clientes', 'por que botix', 'diferencia', 'mejor que', 'ventajas', 'beneficio*'],
       r: 'Piensa en las citas que se escapan: mensajes que contestas tarde, llamadas que no coges con las manos ocupadas, gente que escribe a las once de la noche y por la mañana ya ha reservado en otro sitio.\n\nEl asistente contesta en segundos, a cualquier hora, y deja la cita hecha y recordada. Tú solo te ocupas de lo que de verdad necesita a una persona. Y sin permanencia: si no te compensa, lo dejas.',
       op: ['Simular una reserva', '¿Cuánto cuesta?'] },
